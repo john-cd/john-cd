@@ -2,7 +2,7 @@
 
 # Follow-ups
 
-No open tasks.
+[Review the profile README, contact details, and project links](https://github.com/john-cd/john-cd/issues/4).
 
 ## Hosted verification
 
